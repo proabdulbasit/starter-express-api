@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node init && node index.js"
+    "start": "node initiate && node index.js"
   },
   "repository": {
     "type": "git",
